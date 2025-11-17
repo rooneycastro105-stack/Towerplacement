@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run TowerPlacementGame",
+            "request": "launch",
+            "mainClass": "TowerPlacementGame",
+            "vmArgs": "--module-path \"C:/Users/USUARIO/Downloads/Nueva carpeta/javafx-sdk-25.0.1/lib\" --add-modules javafx.controls,javafx.fxml"
+        }
+    ]
+}
